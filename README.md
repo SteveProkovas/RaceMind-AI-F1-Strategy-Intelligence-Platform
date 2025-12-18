@@ -248,13 +248,6 @@ This project integrates multiple academic disciplines:
 - **Information Theory**: Signal processing, data compression, entropy applications
 - **Machine Learning**: Time series forecasting, reinforcement learning, anomaly detection
 
-## 🎓 Career Alignment
-
-This project specifically targets opportunities in London's motorsport industry:
-- **Primary Targets**: Mercedes AMG F1 (Brackley), McLaren Racing (Woking), Williams Racing (Grove)
-- **Secondary Targets**: F1 data engineering roles, motorsport software development
-- **Academic Pathways**: Graduate research opportunities, technical publications
-
 ## 👥 Contributing
 
 While this is primarily a personal portfolio project, suggestions and feedback are welcome. Please contact me directly at [sprokovas@gmail.com](mailto:sprokovas@gmail.com) with any ideas or collaboration proposals.
